@@ -1,0 +1,5 @@
+{
+  "name": "Super React Bros",
+  "description": "A high-fidelity platformer engine using React, TypeScript, and Canvas 2D with retro sprite graphics and CRT effects.",
+  "requestFramePermissions": []
+}
